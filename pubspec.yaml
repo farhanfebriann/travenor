@@ -1,0 +1,39 @@
+name: travenor
+description: A full-fidelity travel application.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  path_provider: ^2.1.5
+
+  # State Management
+  provider: ^6.1.2
+
+  # UI / Fonts
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10+1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.2
+  http: ^1.6.0
+  carousel_slider: ^5.1.2
+  url_launcher: ^6.3.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
